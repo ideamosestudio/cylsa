@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name: Caché de portada CYL
+ * Plugin Name: Caché de portada Cylsa
  * Description: Reutiliza la portada pública entre visitas anónimas.
  */
 defined('ABSPATH') || exit;

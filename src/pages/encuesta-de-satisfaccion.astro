@@ -4,20 +4,20 @@ import survey from '../data/survey.json';
 import SurveyRoute from '../components/SurveyRoute.astro';
 import ArrowIcon from '../components/ArrowIcon.astro';
 import '../styles/survey.css';
-const guidance = ['Para empezar, contanos quién sos.', 'Pensá en tu última visita a CYL.', 'Ahora nos interesa cómo te atendió el equipo.', 'Si pudieras cambiar algo de tu visita, ¿qué sería?'];
+const guidance = ['Para empezar, contanos quién sos.', 'Pensá en tu última visita a Cylsa.', 'Ahora nos interesa cómo te atendió el equipo.', 'Si pudieras cambiar algo de tu visita, ¿qué sería?'];
 const scales: Record<string, [string, string]> = {
   trust: ['En desacuerdo', 'De acuerdo'],
   service_satisfaction: ['Nada satisfecho', 'Muy satisfecho'],
   quality: ['Nada satisfecho', 'Muy satisfecho'],
 };
 ---
-<InternalPageLayout title="Encuesta de satisfacción" description="Contanos cómo fue tu experiencia con CYL Neumáticos. Tu opinión nos ayuda a mejorar la calidad de nuestro servicio y atención." eyebrow="TU OPINIÓN CUENTA" heading="Encuesta de satisfacción" intro="" showHero={false}>
+<InternalPageLayout title="Encuesta de satisfacción" description="Contanos cómo fue tu experiencia con Cylsa Neumáticos. Tu opinión nos ayuda a mejorar la calidad de nuestro servicio y atención." eyebrow="TU OPINIÓN CUENTA" heading="Encuesta de satisfacción" intro="" showHero={false}>
   <section class="survey" aria-labelledby="survey-title">
     <header class="survey__intro">
       <div class="survey__invitation">
         <p class="internal-kicker">Encuesta de satisfacción</p>
         <h1 id="survey-title">¿CÓMO FUE<br /><em>TU VISITA?</em></h1>
-        <p>Contanos qué salió bien y qué podríamos hacer mejor la próxima vez que vengas a CYL.</p>
+        <p>Contanos qué salió bien y qué podríamos hacer mejor la próxima vez que vengas a Cylsa.</p>
         <div class="survey__facts"><span><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 5v5l3 2"/></svg>Unos 3 minutos</span><span>4 pasos</span></div>
       </div>
       <SurveyRoute />

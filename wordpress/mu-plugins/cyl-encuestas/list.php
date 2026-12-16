@@ -1,7 +1,7 @@
 <?php defined('ABSPATH') || exit; ?>
 <div class="wrap cyl-record cyl-inbox">
     <header class="cyl-record__cover">
-        <div><p class="cyl-record__eyebrow">CYL Neumáticos</p><h1>Encuestas de satisfacción</h1></div>
+        <div><p class="cyl-record__eyebrow">Cylsa Neumáticos</p><h1>Encuestas de satisfacción</h1></div>
         <div class="cyl-record__score"><span>Respuestas recibidas</span><strong><?php echo esc_html(number_format_i18n($total)); ?></strong></div>
     </header>
     <section class="cyl-record__section">

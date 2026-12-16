@@ -1,6 +1,6 @@
 <?php
 /*
-Plugin Name: Encuestas CYL
+Plugin Name: Encuestas Cylsa
 Description: Encuesta de satisfacción y bandeja privada de respuestas.
 Version: 1.0.0
 */
@@ -28,7 +28,7 @@ add_filter('render_block',function($html){
     if(!is_ssl())return '<p>Para completar la encuesta, <a href="'.esc_url(set_url_scheme(get_permalink(),'https')).'">abrí la página segura</a>.</p>';
     // Replace only the compiled preview controller; the other page modules remain unchanged.
     $html=preg_replace_callback('~<script\b[^>]*>(.*?)</script>~is',function($m){return str_contains($m[1],'data-survey-form')?'':$m[0];},$html);
-    $html=str_replace('Vista previa · Podés recorrer la encuesta, pero las respuestas todavía no se envían ni se guardan.','CYL guardará tus respuestas al finalizar la encuesta para evaluar y mejorar la atención.',$html);
+    $html=str_replace('Vista previa · Podés recorrer la encuesta, pero las respuestas todavía no se envían ni se guardan.','Cylsa guardará tus respuestas al finalizar la encuesta para evaluar y mejorar la atención.',$html);
     $html=preg_replace('~<form\b[^>]*data-survey-form[^>]*>~i','<form method="post" data-survey-form novalidate data-endpoint="'.esc_url(admin_url('admin-ajax.php','https')).'" data-token="'.esc_attr(wp_create_nonce('cyl_enc_submit')).'">',$html,1);
     $html=str_replace(array('Recorrido completado','Terminaste la vista previa de la encuesta. Tus respuestas no se enviaron ni se guardaron.','Activá JavaScript para recorrer los cuatro pasos de esta vista previa. No se enviará ningún dato.'),array('Respuesta recibida','Gracias por contarnos tu experiencia. Tu respuesta quedó guardada.','Activá JavaScript para completar la encuesta.'),$html);
     return $html.'<script type="module" src="'.esc_url(plugins_url('cyl-encuestas/form.js',__FILE__)).'?v=2"></script>';
@@ -73,7 +73,7 @@ add_action('admin_post_cyl_enc_delete',function(){
     delete_option('cyl_enc_mail_'.$id);
     wp_safe_redirect(admin_url('admin.php?page=cyl-encuestas'));exit;
 });
-add_action('admin_menu',function(){add_menu_page('Encuestas CYL','Encuestas CYL',current_user_can('manage_options')?'manage_options':'cyl_ver_encuestas','cyl-encuestas','cyl_enc_admin','dashicons-feedback',26);});
+add_action('admin_menu',function(){add_menu_page('Encuestas Cylsa','Encuestas Cylsa',current_user_can('manage_options')?'manage_options':'cyl_ver_encuestas','cyl-encuestas','cyl_enc_admin','dashicons-feedback',26);});
 add_action('admin_enqueue_scripts',function($screen){
     if($screen==='toplevel_page_cyl-encuestas'){
         wp_enqueue_style('cyl-survey-detail',plugins_url('cyl-encuestas/detail.css',__FILE__),array(),'1.1');

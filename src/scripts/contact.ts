@@ -30,7 +30,7 @@ document.querySelectorAll<HTMLFormElement>('[data-contact-form]').forEach(form =
       await submitContact(new FormData(form));
       form.reset();
       status.dataset.state = 'success';
-      status.innerHTML = '<svg class="contact-confirmation__icon" width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5"/><path d="m12 20 5 5 11-11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="contact-confirmation__copy"><strong>¡Tu consulta fue enviada!</strong><span>Gracias por escribirnos. El equipo de CYL se pondrá en contacto con vos a través de los datos que nos dejaste.</span></span>';
+      status.innerHTML = '<svg class="contact-confirmation__icon" width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5"/><path d="m12 20 5 5 11-11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="contact-confirmation__copy"><strong>¡Tu consulta fue enviada!</strong><span>Gracias por escribirnos. El equipo de Cylsa se pondrá en contacto con vos a través de los datos que nos dejaste.</span></span>';
       status.tabIndex = -1;
       status.focus({preventScroll:true});
       status.scrollIntoView({block:'nearest',behavior:'auto'});

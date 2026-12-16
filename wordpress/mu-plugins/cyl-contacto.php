@@ -1,7 +1,7 @@
 <?php
 /*
-Plugin Name: Contacto CYL
-Description: Entrega los mensajes de contacto desde el hosting de CYL.
+Plugin Name: Contacto Cylsa
+Description: Entrega los mensajes de contacto desde el hosting de Cylsa.
 Version: 1.0.0
 */
 defined('ABSPATH') || exit;
@@ -13,7 +13,7 @@ function cyl_contact_request() {
     $origins = array('https://www.cylneumaticos.com.ar','https://cylneumaticos.com.ar','https://ideamosestudio.github.io');
     $origin = $_SERVER['HTTP_ORIGIN'] ?? '';
     if (!is_ssl() || ($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST' || !in_array($origin, $origins, true)) {
-        cyl_contact_error('Abrí el formulario desde el sitio de CYL.', 403);
+        cyl_contact_error('Abrí el formulario desde el sitio de Cylsa.', 403);
     }
     header('Access-Control-Allow-Origin: '.$origin);
     header('Vary: Origin', false);
@@ -45,7 +45,7 @@ function cyl_contact_request() {
     $body="Nombre: {$data['nombre']}\nTeléfono: {$data['telefono']}\nEmail: {$data['email']}\nSucursal: ".$branches[$data['sucursal']]."\nVehículo: {$data['vehiculo']}\n\nConsulta:\n{$data['mensaje']}";
     $headers=array('Content-Type: text/plain; charset=UTF-8');
     if ($data['email']!=='') $headers[]='Reply-To: '.$data['email'];
-    if (!wp_mail('hola@cylneumaticos.com.ar','Consulta desde la web de CYL',$body,$headers)) {
+    if (!wp_mail('hola@cylneumaticos.com.ar','Consulta desde la web de Cylsa',$body,$headers)) {
         cyl_contact_error('El servidor no pudo enviar la consulta. Intentá nuevamente.',503);
     }
     wp_send_json_success();

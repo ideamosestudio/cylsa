@@ -177,7 +177,7 @@ export function initTireScene(canvas: HTMLCanvasElement, track: HTMLElement, pro
     },
     undefined,
     (error) => {
-      console.error('CYL 3D model failed to load', error);
+      console.error('Cylsa 3D model failed to load', error);
       track.dataset.modelError = error instanceof Error ? error.message : String(error);
       fallback?.removeAttribute('hidden');
       document.documentElement.classList.add('no-webgl');

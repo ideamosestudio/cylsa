@@ -34,7 +34,7 @@
       "fields": [
         {
           "name": "overall_experience",
-          "label": "¿Cómo calificas tu experiencia, en general, cuando recibiste el servicio de CyL S.A.?",
+          "label": "¿Cómo calificas tu experiencia, en general, cuando recibiste el servicio de Cylsa S.A.?",
           "required": false,
           "type": "rating",
           "options": [
@@ -62,7 +62,7 @@
         },
         {
           "name": "service_satisfaction",
-          "label": "¿Cómo es tu nivel de satisfacción con el servicio que CyL S.A. te brindó?",
+          "label": "¿Cómo es tu nivel de satisfacción con el servicio que Cylsa S.A. te brindó?",
           "required": true,
           "type": "rating",
           "options": [
@@ -90,7 +90,7 @@
         },
         {
           "name": "trust",
-          "label": "¿Qué tan de acuerdo estás con la siguiente afirmación: \"CyL S.A. es una empresa en la que siempre puedo confiar“?",
+          "label": "¿Qué tan de acuerdo estás con la siguiente afirmación: \"Cylsa S.A. es una empresa en la que siempre puedo confiar“?",
           "required": false,
           "type": "rating",
           "options": [
@@ -212,7 +212,7 @@
       "fields": [
         {
           "name": "recommendation",
-          "label": "Basado en tu experiencia ¿Qué probabilidades hay de que recomiendes a CyL S.A. a otros",
+          "label": "Basado en tu experiencia ¿Qué probabilidades hay de que recomiendes a Cylsa S.A. a otros",
           "required": false,
           "type": "select",
           "options": [
@@ -240,7 +240,7 @@
         },
         {
           "name": "comments",
-          "label": "Por favor dejanos tus comentarios sobre cómo podríamos haber mejorado tu experiencia con el Centro de Atención al Cliente de CyL S.A.",
+          "label": "Por favor dejanos tus comentarios sobre cómo podríamos haber mejorado tu experiencia con el Centro de Atención al Cliente de Cylsa S.A.",
           "required": false,
           "type": "textarea"
         }

@@ -43,11 +43,11 @@ function cyl_page_data($slug) {
     return is_file($file) ? json_decode(file_get_contents($file),true) : null;
 }
 add_action('admin_menu', function () {
-    add_theme_page('Preparar sitio CYL','Preparar sitio CYL','manage_options','cyl-setup',function () {
+    add_theme_page('Preparar sitio Cylsa','Preparar sitio Cylsa','manage_options','cyl-setup',function () {
         if (!current_user_can('manage_options')) return;
-        echo '<div class="wrap"><h1>Preparar sitio CYL</h1><p>Crea páginas nuevas y actualiza el diseño de las páginas que siguen iguales a la edición anterior. Conserva el contenido editado en WordPress.</p>';
+        echo '<div class="wrap"><h1>Preparar sitio Cylsa</h1><p>Crea páginas nuevas y actualiza el diseño de las páginas que siguen iguales a la edición anterior. Conserva el contenido editado en WordPress.</p>';
         echo '<form method="post" action="'.esc_url(admin_url('admin-post.php')).'"><input type="hidden" name="action" value="cyl_import">';
-        wp_nonce_field('cyl_import'); submit_button('Crear páginas CYL'); echo '</form></div>';
+        wp_nonce_field('cyl_import'); submit_button('Crear páginas Cylsa'); echo '</form></div>';
     });
 });
 add_action('admin_post_cyl_import', function () {

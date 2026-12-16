@@ -170,7 +170,7 @@ export function initTireScene(canvas: HTMLCanvasElement, track: HTMLElement, pro
     const progress = event.total > 0 ? Math.min(event.loaded / event.total, 1) : null;
     window.dispatchEvent(new CustomEvent('cyl:model-progress', { detail: { progress } }));
   }, (error) => {
-    console.error('CYL premium wheel failed to load', error);
+    console.error('Cylsa premium wheel failed to load', error);
     fallback?.removeAttribute('hidden');
     window.dispatchEvent(new CustomEvent('cyl:model-error'));
   });
@@ -281,7 +281,7 @@ export function initTireScene(canvas: HTMLCanvasElement, track: HTMLElement, pro
         modelReady = false;
         track.classList.remove('model-ready', 'scene-enabled');
         ScrollTrigger.refresh();
-        console.error('CYL premium wheel failed to render', error);
+        console.error('Cylsa premium wheel failed to render', error);
         window.dispatchEvent(new CustomEvent('cyl:model-error'));
         return;
       }

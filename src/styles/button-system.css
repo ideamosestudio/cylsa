@@ -1,4 +1,4 @@
-/* CYL action system: one label treatment and one interaction model for every CTA. */
+/* Cylsa action system: one label treatment and one interaction model for every CTA. */
 :is(.button,.product-inline-cta,.product-care a,.page-cta a,.footer-action,.product-card__cta,.premium-form button,.internal-form button,.site-mobile-nav__primary){
   --cyl-button-bg:radial-gradient(circle at 50% 135%,#430008 0%,#850011 46%,#c81229 100%);
   --cyl-button-color:#fff;

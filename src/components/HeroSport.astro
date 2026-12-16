@@ -6,7 +6,7 @@ import { brands } from '../data/brands';
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
 ---
 
-<section class="sport-hero" id="inicio" data-hero-track aria-label="Presentación de CYL Neumáticos">
+<section class="sport-hero" id="inicio" data-hero-track aria-label="Presentación de Cylsa Neumáticos">
   <div class="sport-stage">
     <div class="sport-bg" aria-hidden="true">
       <span class="sport-bg__flare sport-bg__flare--main" data-sport-flare></span>
@@ -18,10 +18,10 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
 
     <div class="sport-orbit" data-sport-orbit aria-hidden="true">
       <i></i><i></i><i></i><i></i>
-      <span>CYL / MOTION SYSTEM</span>
+      <span>Cylsa / MOTION SYSTEM</span>
     </div>
 
-    <canvas id="tire-canvas" class="sport-canvas" aria-label="Rueda deportiva 3D CYL"></canvas>
+    <canvas id="tire-canvas" class="sport-canvas" aria-label="Rueda deportiva 3D Cylsa"></canvas>
     <div class="sport-fallback" data-webgl-fallback hidden>VISUALIZACIÓN 3D NO DISPONIBLE</div>
 
     <div class="sport-frame" aria-hidden="true">
@@ -29,14 +29,14 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
     </div>
 
     <div class="sport-copy" data-sport-copy>
-      <div class="sport-kicker"><span>01</span> CYLSA NEUMÁTICOS / PATAGONIA</div>
+      <div class="sport-kicker"><span>01</span> Cylsa NEUMÁTICOS / PATAGONIA</div>
       <h1><span>EL MOVIMIENTO</span><span class="animated-title animated-title--red">ES TODO.</span></h1>
       <p>Venta de neumáticos multimarca para seguir avanzando con confianza.</p>
       <div class="sport-actions">
         <a class="button button--primary" href="#universos">Explorar nuestras líneas</a>
         <a class="button button--ghost" href={`${base}cotizacion/`}>Solicitar cotización</a>
       </div>
-      <div class="sport-brand-strip" aria-label="Marcas disponibles en CYL Neumáticos">
+      <div class="sport-brand-strip" aria-label="Marcas disponibles en Cylsa Neumáticos">
         <div class="sport-brand-track">
           {[...brands, ...brands].map(({ file, name }, index) => (
             <span aria-hidden={index >= brands.length}>
@@ -59,7 +59,7 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
       </div>
       <div class="sport-story__step sport-story__step--final" data-story-start="0.75" data-story-end="0.96">
         <p><span>04</span> EL CAMINO EMPIEZA ACÁ</p>
-        <h2>ELEGÍ CYL<em class="animated-title animated-title--red">NEUMÁTICOS.</em></h2>
+        <h2>ELEGÍ Cylsa<em class="animated-title animated-title--red">NEUMÁTICOS.</em></h2>
       </div>
     </div>
 
@@ -69,7 +69,7 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
       <div><small>CONTROL</small><b>PRECISION GRIP</b></div>
     </div>
 
-    <div class="sport-side-code" aria-hidden="true">CYL—NQN&nbsp;&nbsp; / &nbsp;&nbsp;38.95°S&nbsp;&nbsp; / &nbsp;&nbsp;068.06°W</div>
+    <div class="sport-side-code" aria-hidden="true">Cylsa—NQN&nbsp;&nbsp; / &nbsp;&nbsp;38.95°S&nbsp;&nbsp; / &nbsp;&nbsp;068.06°W</div>
     <div class="sport-readout" aria-hidden="true">
       <span data-step-index>00 / 03</span><i></i><b data-step-name>PORTADA</b>
     </div>

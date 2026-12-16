@@ -5,7 +5,7 @@ export const branchSchema = [
   { name: 'Añelo', address: 'Lote 11 – Frac. C, Manzana 35', city: 'Añelo', phone: '+542995483985' },
 ].map((branch, i) => ({
   '@type': 'AutoPartsStore', '@id': `${siteUrl}contacto/#sucursal-${i + 1}`,
-  name: `CYL Neumáticos — ${branch.name}`, url: `${siteUrl}contacto/`, telephone: branch.phone,
+  name: `Cylsa Neumáticos — ${branch.name}`, url: `${siteUrl}contacto/`, telephone: branch.phone,
   parentOrganization: { '@id': `${siteUrl}#organization` },
   address: { '@type': 'PostalAddress', streetAddress: branch.address, addressLocality: branch.city, addressRegion: 'Neuquén', addressCountry: 'AR' },
   openingHoursSpecification: [

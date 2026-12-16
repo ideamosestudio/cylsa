@@ -133,7 +133,7 @@ export function initBrandWheelScene(container: HTMLElement) {
     resize();
     frame = requestAnimationFrame(render);
   }, undefined, (error) => {
-    console.error('CYL Nismo wheel failed to load', error);
+    console.error('Cylsa Nismo wheel failed to load', error);
     fallback?.removeAttribute('hidden');
   });
 

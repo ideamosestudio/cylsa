@@ -15,7 +15,7 @@ defined('ABSPATH') || exit;
     ?>
         <header class="cyl-record__cover">
             <div>
-                <p class="cyl-record__eyebrow">CYL Neumáticos <span>/</span> Encuesta de satisfacción</p>
+                <p class="cyl-record__eyebrow">Cylsa Neumáticos <span>/</span> Encuesta de satisfacción</p>
                 <h1>Respuesta <span>#<?php echo intval($id); ?></span></h1>
                 <p class="cyl-record__byline"><?php echo esc_html($person); ?></p>
                 <p class="cyl-record__date">Recibida el <?php echo esc_html(mysql2date('d/m/Y',$row->fecha)); ?> a las <?php echo esc_html(mysql2date('H:i',$row->fecha)); ?></p>

@@ -15,7 +15,7 @@ document.querySelectorAll<HTMLFormElement>('[data-whatsapp-form]').forEach((form
       const value = field instanceof HTMLSelectElement ? field.selectedOptions[0]?.text.trim() : field.value.trim();
       return value ? [`${field.dataset.messageLabel}: ${value}`] : [];
     });
-    const heading = form.dataset.messageHeading || 'Consulta desde la web de CYL';
+    const heading = form.dataset.messageHeading || 'Consulta desde la web de Cylsa';
     const message = [heading, '', ...lines].join('\n');
     window.open(`https://wa.me/${branchNumbers[branch] || branchNumbers.perticone}?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
   });
@@ -30,7 +30,7 @@ document.querySelectorAll<HTMLFormElement>('[data-mail-form]').forEach((form) =>
       const value = field instanceof HTMLSelectElement ? field.selectedOptions[0]?.text.trim() : field.value.trim();
       return value ? [`${field.dataset.messageLabel}: ${value}`] : [];
     });
-    const subject = form.dataset.mailSubject || 'Contacto desde la web de CYL';
+    const subject = form.dataset.mailSubject || 'Contacto desde la web de Cylsa';
     window.location.href = `mailto:${form.dataset.mailTo}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\n'))}`;
   });
 });
